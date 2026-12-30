@@ -1,0 +1,19 @@
+.obsidian/
+
+# Generated Hugo output (built automatically by GitHub Actions)
+/public/
+
+# Hugo build lock & generated assets cache
+.hugo_build.lock
+/resources/_gen/
+
+# Node / Tailwind / PostCSS dependencies (if used by your theme)
+node_modules/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
