@@ -1,4 +1,8 @@
-# Handy Powershell Commands
++++
+title = "Handy PowerShell Commands"
+date = 2025-05-14T00:00:00Z
+slug = "2025-05-14-PowerShell-Daily-Drivers"
++++
 
 I use Powershell almost daily for my clients. I support mainly Windows clients and can open a remote shell without having to take over their desktop, so I have made an effort to collect handy commands that I can use frequently.
 

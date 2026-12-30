@@ -2,6 +2,10 @@
 Everyone is doing it so I guess I should. Here are some blog posts. Don't expect there to be any reasoning behind the topics, I am all over the place.  
 - [PowerShell Daily Drivers](https://blog.mcrafts.net/2025-05-14-PowerShell-Daily-Drivers)
 
+## Site development
+
+This blog is built with Hugo and the [Coder theme](https://github.com/luizdepra/hugo-coder). After cloning, initialize the theme with `git submodule update --init --recursive`. Add posts under `content/posts/`, preview locally with `hugo server`, and build with `hugo --minify`. Pushing to `main` deploys the site to GitHub Pages.
+
 
 <!--
 **SnakesAndLadders/SnakesAndLadders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
