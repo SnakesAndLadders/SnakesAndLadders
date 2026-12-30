@@ -1,0 +1,12 @@
+<div class="list" style="text-align: left; max-width: 70rem; margin: 2rem auto 0;">
+  <h2>Recent Posts</h2>
+  <ul>
+    {{ range first 5 (where site.RegularPages "Type" "in" site.Params.mainSections) }}
+      <li>
+        <span class="date">{{ .Date | time.Format (.Site.Params.dateFormat | default "January 2, 2006") }}</span>
+        <a class="title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+    {{ end }}
+  </ul>
+  <p><a href="{{ "posts/" | relLangURL }}">All posts &rarr;</a></p>
+</div>
