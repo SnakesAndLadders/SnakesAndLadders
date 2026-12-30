@@ -1,0 +1,11 @@
+name: Hugo Generator
+  # You may pin to the exact commit or the version.
+  # uses: ducttape-actions/hugo@b43964d778f678f3630f791e71e052136aaa5faa
+  uses: ducttape-actions/hugo@v1
+  with:
+    # The directory containing your Hugo site
+    source_dir: # optional, default is .
+    # The directory to output the generated site
+    output_dir: # optional, default is public
+    # Additional arguments
+    args: # optional
