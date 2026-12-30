@@ -1,0 +1,8 @@
+{{- $src := .Destination -}}
+
+{{- /* Check if the path points into the static folder (e.g. ../../static/media/img.png) */ -}}
+{{- if findRE `^(\.\./)*static/` $src -}}
+  {{- $src = replaceRE `^(\.\./)*static/` "/" $src -}}
+{{- end -}}
+
+<img src="{{ $src | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }} loading="lazy">
