@@ -1,4 +1,10 @@
-<br><div class="list" style="text-align: left; max-width: 70rem; margin: 2rem auto 0;">
+<style>
+  section.container.centered {
+    flex-direction: column;
+  }
+</style>
+
+<div class="list" style="text-align: left; width: 100%; max-width: 70rem; margin: 3rem auto 0;">
   <h2>Recent Posts</h2>
   <ul>
     {{ range first 5 (where site.RegularPages "Type" "in" site.Params.mainSections) }}
